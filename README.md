@@ -3,7 +3,7 @@
 My HTTP web server written in C that is platform cross-compatible. The project showcases binding a network socket to a local port (8080), listening for incoming TCP connections and replying with raw HTTP-formatted text.
 
 ## Technical Specification
-To build and run the program, [CMake 3.10+](https://cmake.org/download/) is required. Alongside a C compiler such as [gcc](https://ftp.gnu.org/gnu/gcc/) if on macOS/Linux/WSL as well as a build engine such as [make](https://ftp.gnu.org/gnu/make/) if on macOS/Linux/WSL a shell script has been provided to automate the below:
+To build and run the program, [CMake 3.10+](https://cmake.org/download/) is required. Alongside a C compiler such as [gcc](https://ftp.gnu.org/gnu/gcc/) if on macOS/Linux/WSL as well as a build engine such as [make](https://ftp.gnu.org/gnu/make/). if on macOS/Linux/WSL a shell script has been provided to automate the below:
 ```bash
 bash start_server.sh
 ```
