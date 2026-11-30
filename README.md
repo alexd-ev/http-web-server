@@ -42,13 +42,13 @@ server.c                                    - Server initialisation and running 
 
 ## Project Structure
 ```
-skyblock-generator/
+http-web-server/
 ├── build/                                  - Generated build directory
 ├── include/
 │   └── *.h                                 - Header files
 ├── src/
 │   └── *.c                                 - C source files
-├── .gitignore                              - Ignore C++ and CMake files
+├── .gitignore                              - Ignore C and CMake files
 ├── CMakeLists.txt                          - Configure build for executable
 ├── LICENSE                                 - GPL-3.0 licence
 ├── README.md                               - Documentation
